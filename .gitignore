@@ -11,3 +11,10 @@ dist/
 build/
 result-packet.json
 RESULT.md
+
+# Secrets (Track 8 cleanup): never commit env files
+.env
+.env.*
+!.env.example
+!.env.test.example
+!.env.template
